@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8f6ef;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #292929;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    background-color: #761b1b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 35px;
+    margin-bottom: 8px;
+}
+
+header h1 {
+    font-size: 27px;
+    font-weight: normal;
+}
+
+header p {
+    font-size: 13px;
+}
+
+/* NAVBAR */
+nav {
+    background-color: #10131b;
+    padding: 22px;
+    border-radius: 35px;
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+    margin-bottom: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+/* BERANDA */
+.beranda {
+    text-align: center;
+    padding: 0 10px;
+}
+
+.beranda h2 {
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 3px;
+}
+
+.beranda p {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.foto-toko {
+    width: 320px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+/* MENU */
+.menu {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.menu h2 {
+    display: inline-block;
+    background-color: #e8c3b5;
+    padding: 10px 45px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.daftar-menu {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: nowrap;
+}
+
+.item-menu {
+    width: 120px;
+    text-align: center;
+}
+
+.item-menu img {
+    width: 100px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.item-menu p {
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.item-menu span {
+    display: block;
+    font-size: 13px;
+    color: #777;
+    margin-top: 5px;
+}
+
+/* KONTAK */
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+footer h3 {
+    font-size: 18px;
+    font-weight: normal;
+}
+
+footer p {
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 800px) {
+    body {
+        padding: 10px;
+    }
+
+    .daftar-menu {
+        flex-wrap: wrap;
+    }
+
+    footer {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        gap: 35px;
+    }
+}
